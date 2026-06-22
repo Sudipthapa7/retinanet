@@ -28,10 +28,10 @@ $$FL(p_t) = -\alpha_t (1 - p_t)^\gamma \log(p_t)$$
 ### 1. Clone the repository and navigate inside it
 ```bash
 # Clone the repository
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git)
+git clone [https://github.com/Sudipthapa7/retinanet.git](https://github.com/Sudipthapa7/retinanet)
 
 # Navigate into the project root directory
-cd YOUR_REPOSITORY_NAME
+cd retinanet
 
 ```
 
